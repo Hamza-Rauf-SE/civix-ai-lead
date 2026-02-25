@@ -1,0 +1,4 @@
+fullName,phone,email,street,city,state,zip,birthday,notes,quote,saleAmount,commission,costForLead
+John Doe,+1234567890,john.doe@example.com,123 Main St,New York,NY,10001,1990-01-01,Interested in life insurance,50000,50000,5000,100
+Jane Smith,+1987654321,jane.smith@example.com,456 Oak Ave,Los Angeles,CA,90210,1985-05-15,Looking for health insurance,75000,75000,7500,150
+Bob Johnson,+1555123456,bob.johnson@example.com,789 Pine Rd,Chicago,IL,60601,1978-12-03,Needs auto insurance,30000,30000,3000,75
